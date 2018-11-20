@@ -2,8 +2,8 @@
 
 ### A bevásárló lista kinézete:
 
-[[/pictures/listak.jpeg|Listák kinézete]]
-[[/pictures/lista-felvetel.jpeg|Lista felvétele]]
+[[/pictures/datum-valaszto_pic.png|]]
+[[/pictures/lista-felvetel.png|Lista felvétele]]
 [[/pictures/|]]
 [[/pictures/|]]
 [[/pictures/|]]
