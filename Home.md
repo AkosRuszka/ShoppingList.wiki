@@ -2,7 +2,7 @@
 
 ### A bevásárló lista kinézete:
 
-[[/pictures/listak-pic.png|]]
+[[/pictures/elem-nezet-pic.png|]]
 [[/pictures/lista-felvetel-pic.png|]]
 [[/pictures/datum-valaszto-pic.png|Lista felvétele]]   
 
